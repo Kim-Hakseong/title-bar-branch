@@ -1,0 +1,23 @@
+<!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
+<idea-plugin>
+    <id>tools.testbench.titlebarbranch</id>
+    <name>Title Bar Branch</name>
+    <vendor url="https://testbench.tools">testbench.tools</vendor>
+    <description><![CDATA[
+        <p>Displays the active Git branch of the open project in the IDE window title bar and updates it automatically whenever the branch changes.</p>
+        <p>Supports multi-repository projects by listing unique branches in deterministic order, falls back to the short commit hash on detached HEAD, and truncates long labels cleanly. Useful with window managers, task switchers, and time trackers that read window titles.</p>
+    ]]></description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>Git4Idea</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <titleInfoProvider implementation="tools.testbench.titlebarbranch.BranchTitleInfoProvider"/>
+    </extensions>
+
+    <projectListeners>
+        <listener
+            class="tools.testbench.titlebarbranch.BranchTitleRefreshListener"
+            topic="git4idea.repo.GitRepositoryChangeListener"/>
+    </projectListeners>
+</idea-plugin>
