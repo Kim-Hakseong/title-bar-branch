@@ -55,11 +55,11 @@ Licensed under the [Apache License, Version 2.0](LICENSE).
 
 ## Installation
 
-- **From JetBrains Marketplace:** Settings → Plugins → Marketplace → search "Title Bar Branch". Marketplace page: _TODO (link added after first upload)_.
+- **From JetBrains Marketplace:** Settings → Plugins → Marketplace → search "Title Bar Branch". Marketplace page: https://plugins.jetbrains.com/plugin/37331-title-bar-branch.
 - **From disk:** download the zip from this repository's Releases (or build it with `./gradlew buildPlugin`, output in `build/distributions/`), then Settings → Plugins → ⚙ → Install Plugin from Disk…
 
 ## Links
 
 - Source: https://github.com/Kim-Hakseong/title-bar-branch
 - Issues: https://github.com/Kim-Hakseong/title-bar-branch/issues
-- JetBrains Marketplace: _TODO_
+- JetBrains Marketplace: https://plugins.jetbrains.com/plugin/37331-title-bar-branch
